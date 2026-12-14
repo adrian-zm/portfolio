@@ -25,23 +25,24 @@
                 </div>
                 <div class="drawer-side z-50">
                     <label for="my-drawer-5" aria-label="close sidebar" class="drawer-overlay"></label>
-                    <ul class="menu bg-base-200 min-h-full w-72 sm:w-80 p-4 text-base-content">
+                    <div class="bg-base-200 min-h-full w-72 sm:w-80 p-6 text-base-content text-sm flex flex-col gap-4 border-l border-base-content">
                         <p class="font-display text-xl">Hello!</p>
+                        
                         <p>
-                        I am a Web Development student based in Murcia (Spain), focused on building raw visual experiences through web pages, visual design, and other methods. I bridge structured full-stack engineering with underground, DIY, Y2K-inspired aesthetics.
+                            I am a Web Development student based in Murcia (Spain), focused on building raw visual experiences through web pages, visual design and other methods. I bridge structured full-stack engineering with underground, DIY, Y2K-inspired aesthetics.
                         </p>
-    
+                        
                         <p>
-                        Currently finishing my degree in Web Application Development (DAW) while building personal web archives, generative visuals, and club-driven graphic work under Zuloide.
+                            Currently finishing my degree in Web Application Development (DAW) while building personal web archives, generative visuals, and club-driven graphic work under Zuloide.
                         </p>
 
-                        <ul class="pt-4 space-y-2 text-xs font-mono">
+                        <ul class="border-t border-base-content pt-4 space-y-2 text-xs font-mono">
                             <li><span class="opacity-60">Education:</span> 2nd Year — Web App Dev (DAW)</li>
-                            <li><span class="opacity-60">Focus:</span> Frontend · UI · Visual &amp; Creative Direction</li>
-                            <li><span class="opacity-60">Creative side:</span> Zuloide (Audio / Visuals / Other projects)</li>
+                            <li><span class="opacity-60">Focus:</span> Frontend · UI · Visual Direction</li>
+                            <li><span class="opacity-60">Creative Lab:</span> Zuloide (Audio / Visuals / Print)</li>
                             <li><span class="opacity-60">Status:</span> Open for Internship &amp; Collabs</li>
                         </ul>
-                    </ul>
+                    </div>
                 </div>
             </div>
 
@@ -58,7 +59,7 @@
     </header>
 
     <!-- SECCION HERO -->
-    <section id="hero" class="relative min-h-screen flex flex-col z-10 justify-between bg-[url('/img/herobg.png')] bg-cover bg-center backdrop-blur-2xl border-b-2 border-base-content">
+    <section id="hero" style="background-image: url('img/herobg.png');" class="relative min-h-screen flex flex-col z-10 justify-between bg-cover bg-center backdrop-blur-2xl border-b-2 border-base-content">
         
         <div class="flex flex-row justify-between items-center gap-2 p-3 sm:p-4 mt-20 lg:mt-30 mx-2 sm:mx-6 lg:mx-16">
             
@@ -79,11 +80,11 @@
             <div class="flex flex-col items-end text-right shrink-0 gap-1.5 sm:gap-2 text-[10px] sm:text-xs lg:text-sm font-mono">
                 <div>
                     <span class="uppercase tracking-widest text-base-content/50 block text-[9px] sm:text-[10px]">Frontend</span>
-                    <span class="italic">HTML5 · CSS · Tailwind · JS</span>
+                    <span class="italic">HTML5 · CSS · Tailwind · TS</span>
                 </div>
                 <div>
                     <span class="uppercase tracking-widest text-base-content/50 block text-[9px] sm:text-[10px]">Backend</span>
-                    <span class="italic">Java · Laravel · SQL</span>
+                    <span class="italic">PHP · Laravel · SQL</span>
                 </div>
                 <div>
                     <span class="uppercase tracking-widest text-base-content/50 block text-[9px] sm:text-[10px]">Tools</span>
@@ -118,8 +119,7 @@
                         <h3 class="font-display text-2xl lg:text-3xl">zuloide.top</h3>
                         <p class="mt-2 text-sm lg:text-base text-base-content/80">My biggest project: a personal web where I can expose my favorite things and hobbies to the internet</p>
                         <div class="flex flex-wrap gap-2 mt-4 font-mono text-xs">
-                            <span class="border border-base-content px-2 py-0.5">HTML5</span>
-                            <span class="border border-base-content px-2 py-0.5">CSS</span>
+                            <span class="border border-base-content px-2 py-0.5">Tailwind</span>
                             <span class="border border-base-content px-2 py-0.5">Javascript</span>
                         </div>
                     </div>
@@ -133,11 +133,10 @@
             <article class="md:col-span-7 border border-base-content p-6 flex flex-col bg-base-200 hover:shadow-[6px_6px_0px_0px_var(--color-base-content)] transition">
                 <img src="img/p2-preview.jpeg" alt="science week web page image" class="w-full aspect-video object-cover border border-base-content mb-4" />
                 <h3 class="font-display text-2xl">Lambda-Physics</h3>
-                <p class="mt-2 text-sm text-base-content/80">I was involved in the frontend of a short project developed in two weeks in collaboration with the physics department of my school.</p>
+                <p class="mt-2 text-sm text-base-content/80">Short project developed in two weeks in collaboration with the physics department of my school. I was the responsible for the frontend and it was my first real project.</p>
                 <div class="flex flex-wrap gap-2 mt-4 font-mono text-xs">
-                    <span class="border border-base-content px-2 py-0.5">HTML5</span>
-                    <span class="border border-base-content px-2 py-0.5">CSS</span>
-                    <span class="border border-base-content px-2 py-0.5">Typescript</span>
+                    <span class="border border-base-content px-2 py-0.5">HTML5+CSS</span>
+                    <span class="border border-base-content px-2 py-0.5">SQL</span>
                 </div>
                 <div class="mt-auto pt-6 flex gap-4 font-bold text-sm items-center">
                     <a href="https://lambda-physics2.duckdns.org/index.html" target="_blank" rel="noopener noreferrer" class="btn bg-primary text-base-100 hover:bg-primary/90 origin-center hover:scale-125 transition-all">Web ↗</a>
@@ -147,7 +146,7 @@
 
             <article class="md:col-span-5 border border-base-content p-6 flex flex-col bg-base-200 hover:shadow-[6px_6px_0px_0px_var(--color-base-content)] transition">
                 <img src="img/p3.webp" alt="personal graphic design collage" class="w-full aspect-video object-cover border border-base-content mb-4" />
-                <h3 class="font-display text-2xl">Visual archive</h3>
+                <h3 class="font-display text-2xl">Graphic design</h3>
                 <p class="mt-2 text-sm text-base-content/80">Extensive project of conceptual covers and posters.</p>
                 <div class="flex flex-wrap gap-2 mt-4 font-mono text-xs">
                     <span class="border border-base-content px-2 py-0.5">Photoshop</span>
@@ -160,7 +159,7 @@
         </div>
     </section>
 
-<!-- SECCION CONTACTO -->
+    <!-- SECCION CONTACTO -->
     <section id="contacto" class="relative z-10 mt-10 mx-4 my-8 lg:m-20 border border-base-content p-5 lg:p-10 bg-base-100 uppercase">
         <form action="formulario" class="w-full p-2 lg:p-4">
             <div class="mt-2 lg:mt-6 space-y-5 flex flex-col justify-center">
