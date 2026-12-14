@@ -58,26 +58,28 @@
         </nav>
     </header>
 
-    <!-- SECCION HERO -->
-    <section id="hero" style="background-image: url('img/herobg.png');" class="relative min-h-screen flex flex-col z-10 justify-between bg-cover bg-center backdrop-blur-2xl border-b-2 border-base-content">
+<!-- SECCION HERO -->
+    <section id="hero" style="background-image: url('img/herobg.png');" class="relative min-h-dvh flex flex-col z-10 justify-between bg-cover bg-center backdrop-blur-2xl border-b-2 border-base-content">
         
-        <div class="flex flex-row justify-between items-center gap-2 p-3 sm:p-4 mt-20 lg:mt-30 mx-2 sm:mx-6 lg:mx-16">
+        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 p-4 mt-14 sm:mt-20 lg:mt-30 mx-0 sm:mx-6 lg:mx-16">
             
-            <div class="flex flex-row items-center gap-2.5 sm:gap-5 lg:gap-0 min-w-0">
+            <!-- Contenedor que vuelve a agrupar Avatar + Links juntos -->
+            <div class="flex flex-row items-center gap-3 sm:gap-5 lg:gap-0 min-w-0">
                 <div class="avatar shrink-0">
-                    <div class="w-16 sm:w-28 lg:w-52 rounded-full">
-                        <img alt="Avatar de Adrian Zamora" src="img/avatar.jpeg" />
+                    <div class="w-16 sm:w-28 lg:w-52 aspect-square rounded-full">
+                        <img alt="Avatar de Adrian Zamora" src="img/avatar.jpeg" class="object-cover" />
                     </div>
                 </div>
 
-                <div class="flex flex-col items-start p-1 sm:p-4 lg:p-10 gap-1.5 sm:gap-2.5 lg:gap-3 text-xs sm:text-base lg:text-xl min-w-0">
+                <div class="flex flex-col items-start p-1 sm:p-4 lg:p-10 gap-1 sm:gap-2.5 lg:gap-3 text-xs sm:text-base lg:text-xl min-w-0">
                     <a class="link text-base-content inline-block hover:scale-125 origin-left transition duration-200 hover:text-primary" href="https://github.com/adrian-zm" target="_blank" rel="noopener noreferrer">Github ↗</a>
                     <a class="link text-base-content inline-block hover:scale-125 origin-left transition duration-200 hover:text-primary" href="https://www.linkedin.com/in/adrianzm/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
                     <a class="link text-base-content inline-block hover:scale-125 origin-left transition duration-200 hover:text-primary truncate max-w-full" href="mailto:contacto@zuloide.top">contacto@zuloide.top ↗</a>
                 </div>
             </div>
 
-            <div class="flex flex-col items-end text-right shrink-0 gap-1.5 sm:gap-2 text-[10px] sm:text-xs lg:text-sm font-mono">
+            <!-- Stack técnico: En fila/grid compacto en móvil, en columna a la derecha en tablet/PC -->
+            <div class="grid grid-cols-3 sm:flex sm:flex-col items-start sm:items-end text-left sm:text-right w-full sm:w-auto shrink-0 gap-2 pt-2 sm:pt-0 border-t sm:border-t-0 border-base-content/20 text-[10px] sm:text-xs lg:text-sm font-mono">
                 <div>
                     <span class="uppercase tracking-widest text-base-content/50 block text-[9px] sm:text-[10px]">Frontend</span>
                     <span class="italic">HTML5 · CSS · Tailwind · TS</span>
@@ -94,16 +96,16 @@
 
         </div>
 
-        <div class="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-6 p-4 sm:p-6 lg:p-4 pb-6 lg:pb-4"> 
+        <div class="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-3 sm:gap-6 p-4 sm:p-6 lg:p-4 pb-5 lg:pb-4"> 
             <div class="flex flex-col-reverse">
-                <h1 class="font-display text-6xl sm:text-7xl lg:text-9xl leading-[0.92]">
+                <h1 class="font-display text-5xl sm:text-7xl lg:text-9xl leading-[0.92]">
                     Adrian <span class="block ml-[0.35em] lg:ml-[0.55em]">Zamora</span>
                 </h1>
-                <h2 class="text-base sm:text-2xl lg:text-4xl ml-[0.8em] lg:ml-[1.40em] mb-1 text-base-content/70">
+                <h2 class="text-sm sm:text-2xl lg:text-4xl ml-[0.8em] lg:ml-[1.40em] mb-1 text-base-content/70">
                     Creative &amp; Frontend developer
                 </h2>
             </div>
-            <a class="self-end lg:self-auto px-2 py-2 lg:px-10 lg:py-10 text-4xl sm:text-5xl lg:text-7xl underline uppercase inline-block hover:text-secondary hover:scale-125 origin-right transition-all duration-200" href="#proyectos">projects &darr;</a>
+            <a class="self-end lg:self-auto px-2 py-1 lg:px-10 lg:py-10 text-3xl sm:text-5xl lg:text-7xl underline uppercase inline-block hover:text-secondary hover:scale-125 origin-right transition-all duration-200" href="#proyectos">projects &darr;</a>
         </div>
     </section>
 
