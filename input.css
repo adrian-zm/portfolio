@@ -1,0 +1,96 @@
+@font-face {
+  font-family: 'Victor Mono';
+  src: url('./fonts/VictorMono-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Victor Mono';
+  src: url('./fonts/VictorMono-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Victor Mono';
+  src: url('./fonts/VictorMono-Italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'WonderType';
+  src: url('./fonts/WonderType-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-mono: 'Victor Mono', monospace;
+  --font-display: 'WonderType', Georgia, serif;
+}
+
+
+
+/* cosas del tailwind y daisy ui (el tema y tal) */
+@import "tailwindcss";
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+  name: "portfolio";
+  default: true;
+  color-scheme: "light";
+
+  --color-base-100: #FAF9F6;
+  --color-base-200: #F0EFEA;
+  --color-base-300: #E2E0D8;
+  --color-base-content: #050e1c;
+
+  --color-primary: #0063C6;
+  --color-primary-content: #FAF9F6;
+
+  --color-secondary: #49F69A;
+  --color-secondary-content: #091026;
+
+  --radius-selector: 0rem;
+  --radius-field: 0rem;
+  --radius-box: 0rem;
+}
+
+@plugin "daisyui/theme" {
+  name: "portfolio-dark";
+  color-scheme: "dark";
+
+  --color-base-100: #050e1c;
+  --color-base-200: #0B172A;
+  --color-base-300: #13223B;
+  --color-base-content: #FAF9F6;
+
+  --color-primary: #0063C6;
+  --color-primary-content: #FAF9F6;
+
+  --color-secondary: #49F69A;
+  --color-secondary-content: #091026;
+
+  --radius-selector: 0rem;
+  --radius-field: 0rem;
+  --radius-box: 0rem;
+}
+
+@keyframes bajar-infinito {
+  from {
+    transform: translateY(-50%);
+  }
+  to {
+    transform: translateY(0%);
+  }
+}
+
+.pista-vertical {
+  animation: bajar-infinito 10s linear infinite;
+}
