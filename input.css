@@ -24,7 +24,7 @@
 
 @font-face {
   font-family: 'WonderType';
-  src: url('./fonts/WonderType-Regular.woff2') format('woff2');
+  src: url('./fonts/WonderType-Regular.otf') format('opentype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
